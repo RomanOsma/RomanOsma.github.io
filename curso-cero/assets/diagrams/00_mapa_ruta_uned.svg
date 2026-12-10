@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="725.4pt" height="235.958281pt" viewBox="0 0 725.4 235.958281" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-25T11:57:25.020264</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 235.958281 
+L 725.4 235.958281 
+L 725.4 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 23.956941 87.652517 
+L 162.533647 87.652517 
+Q 170.932235 87.652517 170.932235 80.182869 
+L 170.932235 42.834634 
+Q 170.932235 35.364987 162.533647 35.364987 
+L 23.956941 35.364987 
+Q 15.558353 35.364987 15.558353 42.834634 
+L 15.558353 80.182869 
+Q 15.558353 87.652517 23.956941 87.652517 
+z
+" clip-path="url(#p146e71e6f6)" style="fill: #dbeafe; stroke: #1d4ed8; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 23.956941 149.899575 
+L 162.533647 149.899575 
+Q 170.932235 149.899575 170.932235 142.429928 
+L 170.932235 105.081693 
+Q 170.932235 97.612046 162.533647 97.612046 
+L 23.956941 97.612046 
+Q 15.558353 97.612046 15.558353 105.081693 
+L 15.558353 142.429928 
+Q 15.558353 149.899575 23.956941 149.899575 
+z
+" clip-path="url(#p146e71e6f6)" style="fill: #dbeafe; stroke: #1d4ed8; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 23.956941 212.146634 
+L 162.533647 212.146634 
+Q 170.932235 212.146634 170.932235 204.676987 
+L 170.932235 167.328752 
+Q 170.932235 159.859105 162.533647 159.859105 
+L 23.956941 159.859105 
+Q 15.558353 159.859105 15.558353 167.328752 
+L 15.558353 204.676987 
+Q 15.558353 212.146634 23.956941 212.146634 
+z
+" clip-path="url(#p146e71e6f6)" style="fill: #dbeafe; stroke: #1d4ed8; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 212.925176 106.326634 
+L 358.500706 106.326634 
+Q 366.899294 106.326634 366.899294 98.856987 
+L 366.899294 47.191928 
+Q 366.899294 39.722281 358.500706 39.722281 
+L 212.925176 39.722281 
+Q 204.526588 39.722281 204.526588 47.191928 
+L 204.526588 98.856987 
+Q 204.526588 106.326634 212.925176 106.326634 
+z
+" clip-path="url(#p146e71e6f6)" style="fill: #ccfbf1; stroke: #0f766e; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 212.925176 187.247811 
+L 358.500706 187.247811 
+Q 366.899294 187.247811 366.899294 179.778164 
+L 366.899294 128.113105 
+Q 366.899294 120.643458 358.500706 120.643458 
+L 212.925176 120.643458 
+Q 204.526588 120.643458 204.526588 128.113105 
+L 204.526588 179.778164 
+Q 204.526588 187.247811 212.925176 187.247811 
+z
+" clip-path="url(#p146e71e6f6)" style="fill: #ccfbf1; stroke: #0f766e; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 408.892235 106.326634 
+L 547.468941 106.326634 
+Q 555.867529 106.326634 555.867529 98.856987 
+L 555.867529 47.191928 
+Q 555.867529 39.722281 547.468941 39.722281 
+L 408.892235 39.722281 
+Q 400.493647 39.722281 400.493647 47.191928 
+L 400.493647 98.856987 
+Q 400.493647 106.326634 408.892235 106.326634 
+z
+" clip-path="url(#p146e71e6f6)" style="fill: #ccfbf1; stroke: #0f766e; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 408.892235 187.247811 
+L 547.468941 187.247811 
+Q 555.867529 187.247811 555.867529 179.778164 
+L 555.867529 128.113105 
+Q 555.867529 120.643458 547.468941 120.643458 
+L 408.892235 120.643458 
+Q 400.493647 120.643458 400.493647 128.113105 
+L 400.493647 179.778164 
+Q 400.493647 187.247811 408.892235 187.247811 
+z
+" clip-path="url(#p146e71e6f6)" style="fill: #ccfbf1; stroke: #0f766e; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 590.861647 106.326634 
+L 704.942471 106.326634 
+Q 713.341059 106.326634 713.341059 98.856987 
+L 713.341059 47.191928 
+Q 713.341059 39.722281 704.942471 39.722281 
+L 590.861647 39.722281 
+Q 582.463059 39.722281 582.463059 47.191928 
+L 582.463059 98.856987 
+Q 582.463059 106.326634 590.861647 106.326634 
+z
+" clip-path="url(#p146e71e6f6)" style="fill: #fef3c7; stroke: #d97706; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 590.861647 205.921928 
+L 704.942471 205.921928 
+Q 713.341059 205.921928 713.341059 198.452281 
+L 713.341059 128.113105 
+Q 713.341059 120.643458 704.942471 120.643458 
+L 590.861647 120.643458 
+Q 582.463059 120.643458 582.463059 128.113105 
+L 582.463059 198.452281 
+Q 582.463059 205.921928 590.861647 205.921928 
+z
+" clip-path="url(#p146e71e6f6)" style="fill: #fee2e2; stroke: #dc2626; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; fill: #0f2942" transform="translate(56.135294 58.786096)">T1. Polinomios y</text>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; fill: #0f2942" transform="translate(52.072794 68.388283)">Fracciones Algebr.</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; fill: #0f2942" transform="translate(51.422794 121.033467)">T2. Inecuaciones y</text>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; fill: #0f2942" transform="translate(59.796544 130.635029)">T3-4. Log / Exp</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; fill: #0f2942" transform="translate(53.145294 183.440213)">T5. Trigonometría</text>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; fill: #0f2942" transform="translate(71.834669 193.042401)">Completa</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; fill: #0f2942" transform="translate(233.531066 70.301801)">T6. Dominios, Gráficas,</text>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; fill: #0f2942" transform="translate(234.952941 80.223989)">Composición e Inversa</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; fill: #0f2942" transform="translate(236.565441 151.382978)">T7. Límites, Asíntotas</text>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; fill: #0f2942" transform="translate(254.406691 160.985165)">y Continuidad</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; fill: #0f2942" transform="translate(445.609963 70.301801)">T8. Derivadas,</text>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; fill: #0f2942" transform="translate(438.411213 79.903989)">Optimiz. y Curvas</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; fill: #0f2942" transform="translate(442.796213 150.552978)">T9. Integrales y</text>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; fill: #0f2942" transform="translate(440.613713 161.495165)">Cálculo de Áreas</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; fill: #0f2942" transform="translate(615.775184 70.141801)">T10. Matrices,</text>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; fill: #0f2942" transform="translate(607.583309 80.063989)">Determ. y Rouché</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 7.6px; font-family: 'DejaVu Sans'; fill: #0f2942" transform="translate(600.365246 151.421795)">T11-12. Puente UNED:</text>
+    <text style="font-weight: 700; font-size: 7.6px; font-family: 'DejaVu Sans'; fill: #0f2942" transform="translate(602.85484 160.543873)">Complejos, Vectores,</text>
+    <text style="font-weight: 700; font-size: 7.6px; font-family: 'DejaVu Sans'; fill: #0f2942" transform="translate(614.53509 169.665951)">Taylor, Bolzano,</text>
+    <text style="font-weight: 700; font-size: 7.6px; font-family: 'DejaVu Sans'; fill: #0f2942" transform="translate(621.743215 179.092029)">Lógica y Σ/Π</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 172.162583 62.047335 
+Q 188.082085 66.489279 202.601619 70.540596 
+" style="fill: none; stroke: #475569; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 198.954777 67.238999 
+L 202.601619 70.540596 
+L 197.772236 71.477112 
+z
+" style="fill: #475569; stroke: #475569; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 171.511185 122.216997 
+Q 188.079156 102.280813 203.718162 83.462449 
+" style="fill: none; stroke: #475569; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 199.213927 85.440295 
+L 203.718162 83.462449 
+L 202.597897 88.252544 
+z
+" style="fill: #475569; stroke: #475569; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 171.689829 184.630349 
+Q 188.079854 169.195691 203.411764 154.757473 
+" style="fill: none; stroke: #475569; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 198.700282 156.172371 
+L 203.411764 154.757473 
+L 201.716793 159.375597 
+z
+" style="fill: #475569; stroke: #475569; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 285.712941 107.706373 
+Q 285.712941 113.484743 285.712941 117.809669 
+" style="fill: none; stroke: #475569; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 287.912941 113.409669 
+L 285.712941 117.809669 
+L 283.512941 113.409669 
+z
+" style="fill: #475569; stroke: #475569; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 368.202859 77.692987 
+Q 383.69744 77.692987 397.738576 77.692987 
+" style="fill: none; stroke: #475569; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 393.338576 75.492987 
+L 397.738576 77.692987 
+L 393.338576 79.892987 
+z
+" style="fill: #475569; stroke: #475569; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 367.158418 152.499826 
+Q 383.697147 122.198394 399.539545 93.172746 
+" style="fill: none; stroke: #475569; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 395.500463 95.980915 
+L 399.539545 93.172746 
+L 399.362631 98.088913 
+z
+" style="fill: #475569; stroke: #475569; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 478.180588 107.706373 
+Q 478.180588 113.484743 478.180588 117.809669 
+" style="fill: none; stroke: #475569; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 480.380588 113.409669 
+L 478.180588 117.809669 
+L 475.980588 113.409669 
+z
+" style="fill: #475569; stroke: #475569; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 557.167763 74.580634 
+Q 569.516509 74.580634 580.411812 74.580634 
+" style="fill: none; stroke: #475569; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 576.011812 72.380634 
+L 580.411812 74.580634 
+L 576.011812 76.780634 
+z
+" style="fill: #475569; stroke: #475569; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 557.104712 154.761107 
+Q 569.515289 157.991707 580.519296 160.856162 
+" style="fill: none; stroke: #475569; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 576.815412 157.618687 
+L 580.519296 160.856162 
+L 575.706986 161.876785 
+z
+" style="fill: #475569; stroke: #475569; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #0f2942" x="362.7" y="14.558281" transform="rotate(-0 362.7 14.558281)">Mapa de Ruta — Curso Cero de Matemáticas → Grado en Ing. Informática / IA (UNED)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p146e71e6f6">
+   <rect x="5.76" y="18.558281" width="713.88" height="211.64"/>
+  </clipPath>
+ </defs>
+</svg>

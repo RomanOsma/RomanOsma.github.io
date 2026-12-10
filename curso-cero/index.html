@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Curso Cero de Matemáticas · Grado en Ingeniería en IA (UNED)</title>
+  <meta name="description" content="Manual completo e interactivo de Curso Cero de Matemáticas para Ingeniería Informática e Inteligencia Artificial en la UNED: teoría, fórmulas, trucos, diagramas y ejercicios resueltos paso a paso.">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/katex/katex.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-top">
+        <a class="back-pill" href="../index.html" title="Volver al Panel principal de la UNED">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          Panel UNED
+        </a>
+        <div class="hero-controls">
+          <button type="button" class="ctrl-btn" id="btnFormulaMode" aria-pressed="false" title="Ver solo fórmulas, tablas, diagramas y errores clave">
+            <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 7V4H6l6 8-6 8h12v-3"/></svg>
+            <span>Modo Chuleta</span>
+          </button>
+          <button type="button" class="ctrl-btn" id="btnAllMode" aria-pressed="false" title="Alternar entre estudio por tema o todo el temario en una página">
+            <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg>
+            <span>Todo en 1 página</span>
+          </button>
+          <button type="button" class="ctrl-btn" id="btnTheme" title="Cambiar tema claro / oscuro">
+            <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+            <span id="themeLabel">Tema</span>
+          </button>
+          <button type="button" class="ctrl-btn" id="btnPrint" title="Imprimir o guardar en PDF">
+            <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+            <span class="hide-sm">Imprimir</span>
+          </button>
+        </div>
+      </div>
+
+      <span class="eyebrow"><span class="dot"></span>Curso Cero · Ingeniería Informática &amp; IA (UNED) · Guía Autosuficiente</span>
+      <h1>Curso Cero de <span>Matemáticas</span></h1>
+      <p class="lead">Todo el temario imprescindible explicado desde cero — teoría clara, fórmulas clave, trucos de examen, errores prohibidos y ejercicios resueltos paso a paso — sin necesitar nada más que esta página.</p>
+
+      <div class="hero-bar">
+        <div class="search">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="q" type="search" placeholder="Buscar tema, fórmula, teorema o ejercicio (ej. Ruffini, Rouché, L'Hôpital, partes…)" autocomplete="off">
+          <kbd>/</kbd>
+        </div>
+        <div class="progress-card" id="progressCard">
+          <div class="prog-top">
+            <span>Progreso de estudio</span>
+            <strong id="progText">0 / 12 bloques</strong>
+          </div>
+          <div class="prog-track"><div class="prog-fill" id="progFill" style="width:0%"></div></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-topics" id="mobileTopics" aria-label="Selector rápido de temas"></nav>
+
+  <div class="wrap layout">
+    <aside class="sidebar" id="sidebar" aria-label="Índice del curso">
+      <div class="side-card">
+        <div class="side-head">
+          <span>Temario Completo</span>
+          <small id="sideCount">12 bloques</small>
+        </div>
+        <nav class="toc" id="toc"></nav>
+      </div>
+      <div class="side-card side-tips">
+        <div class="side-head"><span>Atajos de estudio</span></div>
+        <ul>
+          <li><kbd>/</kbd> Buscar en todo el temario</li>
+          <li><kbd>←</kbd> <kbd>→</kbd> Cambiar de tema</li>
+          <li><b>Modo Chuleta</b> oculta la prosa y deja solo fórmulas, tablas y alertas</li>
+          <li>Intenta resolver cada ejercicio antes de pulsar <b>Mostrar solución</b></li>
+        </ul>
+      </div>
+    </aside>
+
+    <main class="main" id="main">
+      <div id="searchBanner" class="search-banner" hidden></div>
+      <div id="content"></div>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="wrap foot-inner">
+      <span>Curso Cero de Matemáticas · Preparación para Fundamentos de Cálculo (71031010) y Fundamentos Algebraicos (71031027) · UNED</span>
+      <span><a href="../index.html">← Volver al Panel del Grado en IA</a></span>
+    </div>
+  </footer>
+
+  <script src="assets/katex/katex.min.js"></script>
+  <script src="assets/katex/contrib/auto-render.min.js"></script>
+  <script>window.CURSO_TOPICS = [];</script>
+  <script src="topics/playlists_ref.js"></script>
+  <script src="topics/t00_ruta.js"></script>
+  <script src="topics/t01_polinomios.js"></script>
+  <script src="topics/t02_inecuaciones.js"></script>
+  <script src="topics/t03_logaritmos.js"></script>
+  <script src="topics/t04_ec_exp_log.js"></script>
+  <script src="topics/t05_trigonometria.js"></script>
+  <script src="topics/t06_dominio.js"></script>
+  <script src="topics/t07_limites.js"></script>
+  <script src="topics/t08_derivadas.js"></script>
+  <script src="topics/t09_integrales.js"></script>
+  <script src="topics/t10_matrices.js"></script>
+  <script src="topics/t11_puente_uned.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

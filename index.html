@@ -2548,6 +2548,13 @@
       <div class="sec-icon" style="background:var(--c-violet-bg);color:var(--c-violet)" id="iaIcon"></div>
       <div><h2>Estudio con IA</h2><p>Cuadernos de Gemini Notebook con el temario y listas de tutorías grabadas de otros años</p></div>
     </div>
+    <div class="panel" style="margin-bottom:12px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px;border-left:4px solid var(--brand)">
+      <div style="min-width:240px;flex:1">
+        <h3 style="margin:0 0 4px;font-size:1.05rem;font-weight:800">Curso Cero de Matemáticas · Grado en Ingeniería en IA</h3>
+        <p style="margin:0;color:var(--muted);font-size:.86rem">Guía autosuficiente con los 10 temas de tus listas + bloque puente UNED: teoría desde cero, fórmulas, diagramas, trucos de examen, autoevaluación y ejercicios resueltos paso a paso.</p>
+      </div>
+      <a class="btn primary" href="curso-cero/index.html" style="text-decoration:none;flex-shrink:0"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 7V4H6l6 8-6 8h12v-3"/></svg>Abrir Curso Cero →</a>
+    </div>
     <div class="ia-row">
       <div class="panel">
         <div class="ex-head"><div><h3>Cuadernos de Gemini Notebook</h3><p>Antes NotebookLM · un cuaderno por asignatura con el temario cargado</p></div></div>
@@ -2711,10 +2718,9 @@ const ESSENTIALS = [
   { t:'Campus UNED', d:'Tu puerta de entrada: Mis estudios, correo @alumno.uned.es y todos los servicios.', u:'https://www.uned.es/universidad/campus/', i:'cap', g1:'#003a2b', g2:'#0a8f6a' },
   { t:'Ágora', d:'Cursos virtuales: materiales, foros, entrega de PEC y calificaciones.', u:'https://agora.uned.es', i:'chat', g1:'#3b1478', g2:'#7c3aed' },
   { t:'Akademos Web', d:'Mis tutorías: horarios, tutorías en línea y enunciados de exámenes anteriores.', u:'https://akademosweb.uned.es', i:'users', g1:'#1e3a8a', g2:'#2563eb' },
-  { t:'GitHub', d:'Mi repositorio con el material y los proyectos de programación de la UNED.', u:'https://github.com', i:'github', g1:'#0f172a', g2:'#475569' },
-  { t:'Portafolio', d:'Mis proyectos, perfil profesional y currículum.', u:'portafolios.html', i:'brief', g1:'#4f46e5', g2:'#7c3aed' },
-  { t:'Curso cero de matemáticas (Guía propia)', d:'Teoría, fórmulas, ejemplos resueltos y ejercicios con solución', u:'cursocero.html', i:'sigma', g1:'#4f46e5', g2:'#7c3aed' },
-
+  { t:'GitHub', d:'Mi repositorio con el material y los proyectos de programación de la UNED.', u:'https://github.com/RomanOsma', i:'github', g1:'#0f172a', g2:'#475569' },
+  { t:'Portafolio', d:'Mis proyectos, perfil profesional y currículum.', u:'portafolios.html', i:'brief', g1:'#4f46e5', g2:'#7c3aed', local:true },
+  { t:'Curso Cero de Matemáticas (Mi guía)', d:'Teoría, fórmulas, ejemplos resueltos y ejercicios con solución', u:'curso-cero/index.html', i:'sigma', g1:'#4f46e5', g2:'#7c3aed', local:true },
 ];
 
 const SECTIONS = [
@@ -2748,6 +2754,7 @@ const SECTIONS = [
     { t:'Roble · grabaciones antiguas', d:'Repositorio antiguo de Intecca', u:'https://roble.intecca.uned.es/fezUNED/', i:'folder' },
   ]},
   { id:'estudio', title:'Recursos de estudio', sub:'Bibliografía y nivelación', icon:'book', color:'violet', links:[
+    { t:'Curso Cero Mates (Mi guía)', d:'Temario completo explicado paso a paso: 10 bloques + puente UNED y autoevaluación', u:'curso-cero/index.html', i:'sigma', local:true },
     { t:'Mi GitHub · material UNED', d:'Repositorio RomanOsma/Uned: proyectos y material de programación', u:'https://github.com/RomanOsma/Uned', i:'github' },
     { t:'Mensajes de Ágora', d:'Avisos y mensajes privados de tus cursos', u:'https://agora.uned.es/message/', i:'chat' },
     { t:'Web de Fundamentos de Programación', d:'Prácticas en C±, notas y enunciados (ETSI Informática)', u:'https://www.issi.uned.es/fp/', i:'globe' },
@@ -2856,14 +2863,15 @@ document.getElementById('secnav').innerHTML =
   `<a href="#tutorias">${ic('users')}Tutorías</a>` +
   `<a href="#examenes">${ic('clock')}Exámenes</a>` +
   `<a href="#estudio-ia">✦ Estudio con IA</a>` +
-  `<a href="#asignaturas">${ic('cap')}Asignaturas</a>`;
+  `<a href="#asignaturas">${ic('cap')}Asignaturas</a>` +
+  `<a href="curso-cero/index.html" style="border-color:var(--brand);color:var(--brand)">${ic('sigma')}Curso Cero Mates</a>`;
 
 /* ================= Menú lateral ================= */
 function renderLinks() {
   const q = state.q;
   const ess = ESSENTIALS.filter(l => !q || norm(l.t + ' ' + l.d).includes(q));
   document.getElementById('heroEss').innerHTML = ess.map(l => `
-    <a class="ecard" style="--g1:${l.g1};--g2:${l.g2}" href="${l.u}" target="_blank" rel="noopener noreferrer">
+    <a class="ecard" style="--g1:${l.g1};--g2:${l.g2}" href="${l.u}"${l.local ? '' : ' target="_blank" rel="noopener noreferrer"'}>
       <span class="ic">${ic(l.i)}</span>
       <strong>${hl(l.t,q)}</strong>
       <span class="d">${hl(l.d,q)}</span>
@@ -2875,7 +2883,7 @@ function renderLinks() {
     if (!items.length) return '';
     return `<div class="sm" id="${sec.id}">
       <div class="sm-h"><span class="ic" style="background:var(--c-${sec.color}-bg);color:var(--c-${sec.color})">${ic(sec.icon)}</span>${sec.title}<small>${items.length}</small></div>
-      ${items.map(l => `<a class="sml" href="${l.u}" target="_blank" rel="noopener noreferrer" title="${esc(l.d)}">${ic(l.i)}<span>${hl(l.t, q)}</span></a>`).join('')}
+      ${items.map(l => `<a class="sml" href="${l.u}"${l.local ? '' : ' target="_blank" rel="noopener noreferrer"'} title="${esc(l.d)}">${ic(l.i)}<span>${hl(l.t, q)}</span></a>`).join('')}
     </div>`;
   }).join('');
 }
@@ -2988,7 +2996,7 @@ const NOTEBOOKS = [
   { name:'Fundamentos Algebraicos', code:'71031027', desc:'Grado en IA · UNED', url:'https://notebook.google.com/notebook/8a45708d-c336-4b48-871c-499838509921' }
 ];
 const SAVED = {
-  '71031010': { area: '', series: [], actual: { t: 'Denia · Antonio Lorente Ricart · viernes 16:30 · curso 2026/27 (se va ampliando)', term: 54127, videos: [['Sesión 1 · Presentación del tema 1', '1032342', '16 oct 2026'], ['Sesión 2 · Tema 1: límites, sucesiones y continuidad', '1036742', '23 oct 2026'], ['Sesión 3 · Tema 1 (final y ejercicios) y tema 2', '1040945', '30 oct 2026']] } },
+  '71031010': { area: '', series: [], actual: { t: 'Denia · Antonio Lorente Ricart · viernes 16:30 · curso 2026/27 (se va ampliando)', term: 54127, videos: [['Sesión 1 · Presentación del tema 1', '1032342', '16 oct 2026'], ['Sesión 2 · Tema 1: límites, sucesiones y continuidad', '1036742', '23 oct 2026'], ['Sesión 3 · Tema 1 (final y ejercicios) y tema 2', '1040945', '30 oct 2026'], ['Sesion 3 EXTRA · Sesion extra Tema 2.', '1049533', '13 nov 2026'], ['Sesion 4 · Tema 2.', '1049567', '13 nov 2026'], ['Calculo Sesion 5 · Tema 3', '1052593', '18 nov 2026'], ['Calculo Sesion 6 · Tema 3 Final y Tema 4', '1057499', '27 nov 2026'], ['Calculo Sesion 7 · Tema 4 final y Tema 5', '1060347', '2 dic 2026'], ['Calculo Sesion 8 · Tema 5 y Tema 6', '1062087', '4 dic 2026']] } },
   '71031033': { area: 'Lógica y Estructuras Discretas', series: [
     { t: 'Bergara · Sol Lozano Serrano · viernes 19:00 · curso 2025/26', term: 45970, videos: [['LED 01 · Presentación y lógica de proposiciones 1', '925873', ''], ['LED 02 · Lógica de proposiciones 2', '929764', '17 oct 2025'], ['LED 03 · Lógica de proposiciones 3', '933946', '24 oct 2025'], ['LED 04 · Lógica de predicados 1', '937889', '31 oct 2025'], ['LED 05 · Lógica de predicados 2', '942012', '7 nov 2025'], ['LED 06 · Lógica de predicados 3', '946198', '14 nov 2025'], ['LED 07 · Conjuntos', '950526', '21 nov 2025'], ['LED 08 · Relaciones', '954878', '28 nov 2025'], ['LED 09 · Funciones', '962287', '12 dic 2025'], ['LED 10 · Combinatoria', '966003', '19 dic 2025'], ['LED 11 · Grafos', '966904', '9 ene 2026'], ['LED 12 · Árboles', '970234', '16 ene 2026']] },
     { t: 'Bergara · Sol Lozano Serrano · curso 2024/25', term: 37572, videos: [['LED 01 · Presentación y lógica de proposiciones 1', '825018', ''], ['LED 02 · Lógica de proposiciones 2', '832408', '19 oct 2024'], ['LED 03 · Lógica de proposiciones 3', '836022', '25 oct 2024'], ['LED 04 · Lógica de predicados 1', '838780', '31 oct 2024'], ['LED 05 · Lógica de predicados 2', '843258', '9 nov 2024'], ['LED 06 · Lógica de predicados 3', '847304', '16 nov 2024'], ['LED 07 · Conjuntos', '851359', '23 nov 2024'], ['LED 08 · Relaciones', '855415', '30 nov 2024'], ['LED 09 · Funciones', '862201', '14 dic 2024'], ['LED 10 · Combinatoria', '865772', '21 dic 2024'], ['LED 11 · Grafos', '867532', '11 ene 2025'], ['LED 12 · Árboles', '870500', '18 ene 2025']] }],
@@ -2996,7 +3004,7 @@ const SAVED = {
   '71901020': { area: 'Fundamentos de Programación', series: [
     { t: 'Tudela · Juan Carlos Alfaro López · lunes 18:00 · curso 2025/26', term: 45509, videos: [['Ejemplos de programas · tema 2', '922564', '6 oct 2025'], ['Temas 3 y 4', '927069', '14 oct 2025'], ['Temas 5 y 6', '930254', '20 oct 2025'], ['Subprogramas (funciones y procedimientos)', '934434', '~27 oct 2025'], ['Temas 8 y 9', '942541', '10 nov 2025'], ['Tema 10', '943471', '11 nov 2025'], ['Temas 11 y 12', '946804', '17 nov 2025'], ['Tema 12 · segunda parte', '951280', '24 nov 2025'], ['Tema 14 · Tipos abstractos de datos', '955524', '1 dic 2025'], ['Tema 15', '962880', '15 dic 2025'], ['Orientaciones sobre la PEC4', '966176', '22 dic 2025'], ['Pinceladas del tema 13', '967331', '12 ene 2026']] },
     { t: 'Tudela · Juan Carlos Alfaro López · lunes 18:00 · curso 2024/25', term: 39058, videos: [['Introducción y temas 1 y 2', '825381', '7 oct 2024'], ['Temas 3 y 4', '828873', '14 oct 2024'], ['Temas 5 y 6', '832826', '21 oct 2024'], ['Ejercicios resueltos · tema 5 funciones y procedimientos', '836679', '28 oct 2024'], ['Temas 8 y 9', '839615', '4 nov 2024'], ['Tema 10 · ampliación de estructuras de control e iteración', '843714', '11 nov 2024'], ['Tema 11 y comienzo del tema 12', '848537', '19 nov 2024'], ['Tema 14', '855847', '2 dic 2024'], ['Tema 15 · Módulos', '858945', '9 dic 2024'], ['Tema 13 · Estructuras no acotadas', '867821', '13 ene 2025']] }],
-    actual: { t: 'Tudela · Juan Carlos Alfaro López · lunes 18:00 · curso 2026/27 (se va ampliando)', term: 53847, videos: [['Presentación · temas 1 y 2', '1025387', '5 oct 2026'], ['Temas 3 y 4', '1032999', '19 oct 2026'], ['Temas 5 y 6', '1037425', '~26 oct 2026'], ['Tema 7 · procedimientos y funciones', '1046038', '9 nov 2026']] } }
+    actual: { t: 'Tudela · Juan Carlos Alfaro López · lunes 18:00 · curso 2026/27 (se va ampliando)', term: 53847, videos: [['Temas 1 y 2', '1025387', '5 oct 2026'], ['Temas 3 y 4', '1032999', '19 oct 2026'], ['Temas 5 y 6', '1037425', '~26 oct 2026'], ['Tema 7', '1046038', '9 nov 2026'], ['Temas 8 y 9', '1050330', '~16 nov 2026'], ['Tema 10 (ampliación de… · Tema 10 (ampliación de instrucciones de control) + test resuelto', '1055337', '23 nov 2026'], ['Temas 11 y 12 (primera… · Temas 11 y 12 (primera parte)', '1058465', '30 nov 2026'], ['Tema 14 (TAD)', '1062441', '7 dic 2026']] } }
 };
 const AGORA = {
   '71031033': { id:16551, sec:188502 }, '71901020': { id:16780, sec:192183 }, '7103104-': { id:19531, sec:232109 },
