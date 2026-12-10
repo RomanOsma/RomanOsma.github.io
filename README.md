@@ -1,35 +1,50 @@
+# Angel Roman Osma
 
+Estudiante del **Grado en Ingeniería en Inteligencia Artificial** de la UNED (España).
+Aprendo construyendo proyectos reales y publicándolos en GitHub:
+webs interactivas, aplicaciones con Python, un sistema de inventario full-stack
+(Django + FastAPI) y un lakehouse en Microsoft Fabric.
 
-### Demo Screeshots
+**Web publicada:** <https://romanosma.github.io/>
 
-![Jack Portfolio Desktop Demo](./readme-images/desktop.png "Desktop Demo")
+## Qué hay en este repositorio
 
-### Prerequisites
+| Ruta | Qué es |
+|---|---|
+| `index.html` | Panel del Grado en IA: calendario académico, tutorías grabadas, exámenes, asignaturas y recursos de estudio |
+| `curso-cero/` | Guía interactiva de Curso Cero de Matemáticas en 12 bloques: teoría desde cero, fórmulas, diagramas, autoevaluación y ejercicios resueltos |
+| `portafolios.html` | Mi portafolio personal: proyectos, habilidades y contacto |
+| `cursocero.html` | Redirección a la guía de Curso Cero (dirección antigua) |
+| `data/tutorias.json` | Lista de tutorías grabadas, actualizada automáticamente cada día por GitHub Actions |
+| `scripts/actualizar_tutorias.py` | Script que genera `data/tutorias.json` desde el repositorio de contenidos digitales de la UNED |
+| `assets/` | CSS, JavaScript e imágenes del portafolio |
 
-Before you begin, ensure you have met the following requirements:
+## Proyectos destacados
 
-* [Git](https://git-scm.com/downloads "Download Git") must be installed on your operating system.
+- **Panel UNED** — esta web: organización del curso 2026/27 con calendario, exámenes y tutorías.
+- **Curso Cero de Matemáticas** — guía autosuficiente de 12 bloques con modo chuleta e impresión a PDF.
+- **Gestión de Biblioteca** — aplicación en Streamlit: <https://practicafinalapppy-nndjjmdxeuoxvtzwicnhj3.streamlit.app/>
+- **SCL Inventory** — inventario full-stack: [frontend con Django](https://github.com/RomanOsma/scl_frontend_django) y [backend con FastAPI](https://github.com/RomanOsma/scl_backend_fastapi).
+- **Lakehouse en Microsoft Fabric** — capas Bronze, Silver y Gold: <https://github.com/RomanOsma/Fabric>
 
-### Run Locally
+## Formación
 
-To run **jack-portfolio** locally, run this command on your git bash:
+- Grado en Ingeniería en IA · UNED (en curso)
+- IBM SkillsBuild: Python, Inteligencia Artificial (aprendizaje basado en proyectos), backend con Flask/Django y Power BI
+- Programa de Becas Google · Fundación SEPE: Análisis de Datos
 
-Linux and macOS:
+## Contacto
+
+- GitHub: <https://github.com/RomanOsma>
+- LinkedIn: <https://www.linkedin.com/in/angel-roman-861583139/>
+- Email: <romanosma@gmail.com>
+
+## Ejecutar en local
+
+Abre `index.html` en el navegador. Para ver las tutorías actualizadas
+(ojo: solo se cargan automáticas por `http/https`), sirve el repo con un servidor estático,
+por ejemplo con la extensión Live Server de VS Code, o:
 
 ```bash
-sudo git clone https://github.com/codewithsadee/jack-portfolio.git
+python -m http.server 8000
 ```
-
-Windows:
-
-```bash
-git clone https://github.com/codewithsadee/jack-portfolio.git
-```
-
-### Contact
-
-If you want to contact with me you can reach me at [Twitter](https://www.twitter.com/codewithsadee).
-
-### License
-
-This project is **free to use** and does not contains any license.
