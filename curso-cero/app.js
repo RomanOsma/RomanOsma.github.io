@@ -193,7 +193,7 @@
       ${
         next
           ? `<button type="button" class="btn primary" data-topic="${esc(next.id)}">${esc(next.shortNum)}. ${esc(next.navTitle || next.title)} →</button>`
-          : `<a class="btn primary" href="../index.html">Volver al Panel UNED →</a>`
+          : `<a class="btn primary" href="../panel-uned.html">Volver al Panel UNED →</a>`
       }
     </div>`;
   }
