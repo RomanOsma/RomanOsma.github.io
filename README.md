@@ -14,7 +14,6 @@ webs interactivas, aplicaciones con Python, un sistema de inventario full-stack
 | `index.html` | Mi portafolio personal (página principal): proyectos, habilidades y contacto |
 | `panel-uned.html` | Panel del Grado en IA: calendario académico, tutorías grabadas, exámenes, asignaturas y recursos de estudio |
 | `curso-cero/` | Guía interactiva de Curso Cero de Matemáticas en 12 bloques: teoría desde cero, fórmulas, diagramas, autoevaluación y ejercicios resueltos |
-| `portafolios.html` | Redirección a la página principal (`index.html`), dirección antigua del portafolio |
 | `cursocero.html` | Redirección a la guía de Curso Cero (dirección antigua) |
 | `data/tutorias.json` | Lista de tutorías grabadas, actualizada automáticamente cada día por GitHub Actions |
 | `scripts/actualizar_tutorias.py` | Script que genera `data/tutorias.json` desde el repositorio de contenidos digitales de la UNED |
