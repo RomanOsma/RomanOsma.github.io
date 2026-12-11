@@ -22,6 +22,7 @@ webs interactivas, aplicaciones con Python, un sistema de inventario full-stack
 ## Proyectos destacados
 
 - **Panel UNED** — `panel-uned.html`: organización del curso 2026/27 con calendario, exámenes y tutorías.
+- **Correspondencia de Santa** — web navideña con Gemini como Santa y cartas guardadas en Firestore en Cloud Run: [repo](https://github.com/RomanOsma/correspondencia-santa).
 - **Curso Cero de Matemáticas** — guía autosuficiente de 12 bloques con modo chuleta e impresión a PDF.
 - **Gestión de Biblioteca** — aplicación en Streamlit: <https://practicafinalapppy-nndjjmdxeuoxvtzwicnhj3.streamlit.app/>
 - **SCL Inventory** — inventario full-stack: [frontend con Django](https://github.com/RomanOsma/scl_frontend_django) y [backend con FastAPI](https://github.com/RomanOsma/scl_backend_fastapi).
