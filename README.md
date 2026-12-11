@@ -11,9 +11,10 @@ webs interactivas, aplicaciones con Python, un sistema de inventario full-stack
 
 | Ruta | Qué es |
 |---|---|
-| `index.html` | Panel del Grado en IA: calendario académico, tutorías grabadas, exámenes, asignaturas y recursos de estudio |
+| `index.html` | Mi portafolio personal (página principal): proyectos, habilidades y contacto |
+| `panel-uned.html` | Panel del Grado en IA: calendario académico, tutorías grabadas, exámenes, asignaturas y recursos de estudio |
 | `curso-cero/` | Guía interactiva de Curso Cero de Matemáticas en 12 bloques: teoría desde cero, fórmulas, diagramas, autoevaluación y ejercicios resueltos |
-| `portafolios.html` | Mi portafolio personal: proyectos, habilidades y contacto |
+| `portafolios.html` | Copia del portafolio principal en su dirección antigua |
 | `cursocero.html` | Redirección a la guía de Curso Cero (dirección antigua) |
 | `data/tutorias.json` | Lista de tutorías grabadas, actualizada automáticamente cada día por GitHub Actions |
 | `scripts/actualizar_tutorias.py` | Script que genera `data/tutorias.json` desde el repositorio de contenidos digitales de la UNED |
@@ -21,7 +22,7 @@ webs interactivas, aplicaciones con Python, un sistema de inventario full-stack
 
 ## Proyectos destacados
 
-- **Panel UNED** — esta web: organización del curso 2026/27 con calendario, exámenes y tutorías.
+- **Panel UNED** — `panel-uned.html`: organización del curso 2026/27 con calendario, exámenes y tutorías.
 - **Curso Cero de Matemáticas** — guía autosuficiente de 12 bloques con modo chuleta e impresión a PDF.
 - **Gestión de Biblioteca** — aplicación en Streamlit: <https://practicafinalapppy-nndjjmdxeuoxvtzwicnhj3.streamlit.app/>
 - **SCL Inventory** — inventario full-stack: [frontend con Django](https://github.com/RomanOsma/scl_frontend_django) y [backend con FastAPI](https://github.com/RomanOsma/scl_backend_fastapi).
@@ -36,12 +37,12 @@ webs interactivas, aplicaciones con Python, un sistema de inventario full-stack
 ## Contacto
 
 - GitHub: <https://github.com/RomanOsma>
-- LinkedIn: <https://www.linkedin.com/in/angel-roman-861583139/>
+- LinkedIn: <https://www.linkedin.com/in/angel-roman-osma-861583139/>
 - Email: <romanosma@gmail.com>
 
 ## Ejecutar en local
 
-Abre `index.html` en el navegador. Para ver las tutorías actualizadas
+Abre `index.html` en el navegador (el portafolio) o `panel-uned.html` para el panel de la carrera. Para ver las tutorías actualizadas
 (ojo: solo se cargan automáticas por `http/https`), sirve el repo con un servidor estático,
 por ejemplo con la extensión Live Server de VS Code, o:
 
