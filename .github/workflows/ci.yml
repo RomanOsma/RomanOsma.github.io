@@ -1,0 +1,25 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Comprobar paginas clave
+        run: |
+          test -f index.html
+          test -f panel-uned.html
+          test -f curso-cero/index.html
+          test -f assets/social-preview.png
+          grep -q "Correspondencia de Santa" index.html
+          grep -q "panel-uned.html" index.html
+          echo "Sitio OK"
