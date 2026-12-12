@@ -26,8 +26,8 @@ jobs:
       - name: Guardar los cambios
         run: |
           if [ -n "$(git status --porcelain data/tutorias.json)" ]; then
-            git config user.name "actualizador-tutorias"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git config user.name "RomanOsma"
+            git config user.email "${{ github.actor_id }}+${{ github.actor }}@users.noreply.github.com"
             git add data/tutorias.json
             git commit -m "Actualiza las listas de tutorías guardadas"
             git pull --rebase origin main
