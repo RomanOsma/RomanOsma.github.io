@@ -329,16 +329,6 @@ body.active { overflow: hidden; }
   margin-left: auto;
 }
 
-.navbar-actions select {
-  color: var(--color-primary);
-  width: 45px;
-}
-
-.navbar-actions option {
-  background: var(--bg-primary);
-  color: var(--color-primary);
-}
-
 .theme-btn {
   padding: 4px;
   width: 48px;
@@ -659,6 +649,17 @@ main { overflow-x: hidden; }
   opacity: 1;
 }
 
+.skill-chip {
+  display: inline-block;
+  background: var(--bg-secondary);
+  color: var(--color-primary);
+  font-family: var(--ff-poppins);
+  font-weight: 700;
+  padding: 10px 18px;
+  border-radius: var(--radius-12);
+  box-shadow: var(--shadow-1);
+}
+
 
 
 
@@ -723,6 +724,35 @@ main { overflow-x: hidden; }
 }
 
 .project-card:is(:hover, :focus) .publish-date { transition-delay: 0.1s; }
+
+/* Tarjeta con doble enlace (spec 001): título y fecha siempre visibles */
+.project-card--dual { background: var(--bg-secondary); }
+
+.project-card--dual .dual-main-link { display: block; }
+
+.project-card--dual .card-content {
+  position: static;
+  width: 100%;
+  padding: 20px 20px 4px;
+}
+
+.project-card--dual :is(.card-title, .publish-date) {
+  opacity: 1;
+  transform: none;
+}
+
+.project-card--dual .dual-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+  padding: 0 20px 20px;
+}
+
+.project-card--dual .dual-links a {
+  color: var(--raw-seinna);
+  font-weight: 700;
+  text-decoration: underline;
+}
 
 .load-more {
   font-size: var(--fs-4);
@@ -1334,5 +1364,27 @@ textarea.input-field {
    */
 
   .about-banner { max-width: 450px; }
+
+}
+
+/**
+ * Accesibilidad (spec 001): respeta prefers-reduced-motion también
+ * en las animaciones que ya existían (fadeIn de habilidades y
+ * transiciones escritas a mano), no solo en las nuevas.
+ */
+
+@media (prefers-reduced-motion: reduce) {
+
+  html { scroll-behavior: auto; }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0s !important;
+    animation-delay: 0s !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0s !important;
+    transition-delay: 0s !important;
+  }
 
 }
