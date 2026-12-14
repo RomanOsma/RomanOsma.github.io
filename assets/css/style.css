@@ -1379,6 +1379,126 @@ textarea.input-field {
 
 }
 
+/*-----------------------------------*\
+ * #REDISEÑO EDITORIAL 2026
+ * Héroe tipográfico a la izquierda (el único fogonazo), estadísticas
+ * planas con regla superior y tarjetas legibles sin hover. Va antes
+ * del bloque prefers-reduced-motion para que este siga mandando.
+\*-----------------------------------*/
+
+.hero {
+  align-items: flex-start;
+  padding-inline: clamp(20px, 6vw, 80px);
+}
+
+.hero-content { max-width: 640px; }
+
+.hero-title {
+  font-family: var(--ff-saira-stencil-one);
+  font-size: clamp(2.3rem, 5.5vw, 3.9rem);
+  line-height: 1.15;
+  text-align: left;
+  color: var(--white);
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.55);
+  margin-bottom: 12px;
+}
+
+.hero-role {
+  font-family: var(--ff-poppins);
+  font-weight: 700;
+  font-size: var(--fs-5);
+  color: var(--white);
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.6);
+  margin-bottom: 28px;
+}
+
+.hero .btn-primary {
+  margin-inline: 0;
+  background: var(--raw-seinna);
+  border-color: var(--raw-seinna);
+  color: var(--black);
+  text-shadow: none;
+}
+
+.hero .btn-primary:is(:hover, :focus) {
+  background: var(--sizzling-sunrise);
+  border-color: var(--sizzling-sunrise);
+  color: var(--black);
+}
+
+.btn {
+  font-family: var(--ff-poppins);
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.section-subtitle {
+  text-transform: none;
+  letter-spacing: 0;
+  font-family: var(--ff-poppins);
+  font-weight: 700;
+  color: var(--raw-seinna);
+}
+
+.section-subtitle::after { background: var(--raw-seinna); }
+
+.section-title { max-width: 640px; }
+
+.stats-card {
+  background: transparent;
+  box-shadow: none;
+  border-radius: 0;
+  border-top: 2px solid var(--color-primary);
+  padding: 20px 4px;
+}
+
+.stats-card:is(:hover, :focus) { transform: none; }
+
+.project-card { background: var(--bg-secondary); }
+
+.project-card::after { display: none; }
+
+.project-card .card-content {
+  position: static;
+  padding: 18px 20px 20px;
+}
+
+.project-card :is(.card-title, .publish-date) {
+  opacity: 1;
+  transform: none;
+}
+
+.project-card .card-title {
+  width: auto;
+  max-width: 100%;
+}
+
+:focus-visible {
+  outline: 3px solid var(--raw-seinna);
+  outline-offset: 3px;
+}
+
+@media (max-width: 767px) {
+
+  .hero-banner {
+    width: 100%;
+    max-width: none;
+    margin-bottom: 20px;
+  }
+
+  .hero-banner img {
+    width: 100%;
+    height: 52vh;
+    object-fit: cover;
+    object-position: center 25%;
+  }
+
+  .hero-content { width: 100%; }
+
+  .hero-title { font-size: clamp(1.85rem, 8.5vw, 2.6rem); }
+
+}
+
 /**
  * Accesibilidad (spec 001): respeta prefers-reduced-motion también
  * en las animaciones que ya existían (fadeIn de habilidades y
