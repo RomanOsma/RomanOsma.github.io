@@ -298,6 +298,18 @@ body.active { overflow: hidden; }
   box-shadow: var(--shadow-1);
 }
 
+/* Estado inicial sobre el héroe fotográfico: velo oscuro y textos
+   siempre blancos para que se lean sobre cualquier zona de la foto.
+   Al hacer scroll manda .header.active (colores del tema), y con el
+   menú móvil abierto tampoco se aplica (el overlay ya da fondo). */
+.header:not(.active):not(:has(.navbar.active)) {
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0));
+}
+
+.header:not(.active):not(:has(.navbar.active)) :is(.logo a, .navbar-link) { color: #fff; }
+
+.header:not(.active):not(:has(.navbar.active)) .nav-toggle-btn span { background: #fff; }
+
 .header .container {
   display: flex;
   justify-content: space-between;
