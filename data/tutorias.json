@@ -1,11 +1,26 @@
 {
- "actualizado": "2026-12-16",
+ "actualizado": "2026-12-18",
  "series": {
   "45970": {
    "videos": [
     [
+     "Webconferencia LA-1 1 de octubre",
+     "921369",
+     ""
+    ],
+    [
+     "webconferencia LA-2 8 de octubre",
+     "924103",
+     ""
+    ],
+    [
      "LED 01 · Presentación y lógica de proposiciones 1",
      "925873",
+     ""
+    ],
+    [
+     "webconferencia LA-3 15 de octubre",
+     "927868",
      ""
     ],
     [
@@ -14,9 +29,19 @@
      "17 oct 2025"
     ],
     [
+     "Webconferencia LA-4 22 de octubre",
+     "932024",
+     ""
+    ],
+    [
      "LED 03 · Lógica de proposiciones 3",
      "933946",
      "24 oct 2025"
+    ],
+    [
+     "webconferencia LA-5 29 de octubre",
+     "936074",
+     ""
     ],
     [
      "LED 04 · Lógica de predicados 1",
@@ -24,9 +49,19 @@
      "31 oct 2025"
     ],
     [
+     "webconferencia LA-6 5 de noviembre",
+     "940021",
+     ""
+    ],
+    [
      "LED 05 · Lógica de predicados 2",
      "942012",
      "7 nov 2025"
+    ],
+    [
+     "webconferencia LA-7 12 de noviembre",
+     "944190",
+     ""
     ],
     [
      "LED 06 · Lógica de predicados 3",
@@ -34,9 +69,19 @@
      "14 nov 2025"
     ],
     [
+     "webconferencia LA-8 19 de noviembre",
+     "948584",
+     ""
+    ],
+    [
      "LED 07 · Conjuntos",
      "950526",
      "21 nov 2025"
+    ],
+    [
+     "webconferencia LA-9 26 de noviembre",
+     "953030",
+     ""
     ],
     [
      "LED 08 · Relaciones",
@@ -44,9 +89,24 @@
      "28 nov 2025"
     ],
     [
+     "webconferencia LA-10 3 de diciembre",
+     "957249",
+     ""
+    ],
+    [
+     "webconferencia LA-11 10 de diciembre",
+     "960505",
+     ""
+    ],
+    [
      "LED 09 · Funciones",
      "962287",
      "12 dic 2025"
+    ],
+    [
+     "webconferencia LA-12 17 de diciembre",
+     "964438",
+     ""
     ],
     [
      "LED 10 · Combinatoria",
@@ -57,6 +117,11 @@
      "LED 11 · Grafos",
      "966904",
      "9 ene 2026"
+    ],
+    [
+     "webconferencia LA-13 14 de enero",
+     "968702",
+     ""
     ],
     [
      "LED 12 · Árboles",
@@ -111,6 +176,11 @@
      "LED 09 · Funciones",
      "862201",
      "14 dic 2024"
+    ],
+    [
+     "PRUEBA TUTORÍA CURSO PRÁCTICAS",
+     "862234",
+     ""
     ],
     [
      "LED 10 · Combinatoria",
@@ -195,6 +265,11 @@
   },
   "39058": {
    "videos": [
+    [
+     "Latín: ante la traducción, 2.ª",
+     "209285",
+     ""
+    ],
     [
      "Introducción y temas 1 y 2",
      "825381",
