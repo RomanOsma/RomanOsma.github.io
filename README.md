@@ -24,9 +24,13 @@ webs interactivas, aplicaciones con Python, un sistema de inventario full-stack
 - **Panel UNED** — `panel-uned.html`: organización del curso 2026/27 con calendario, exámenes y tutorías.
 - **Correspondencia de Santa** — web navideña con Gemini como Santa y cartas guardadas en Firestore en Cloud Run: [repo](https://github.com/RomanOsma/correspondencia-santa).
 - **Curso Cero de Matemáticas** — guía autosuficiente de 12 bloques con modo chuleta e impresión a PDF.
-- **Gestión de Biblioteca** — aplicación en Streamlit: <https://practicafinalapppy-nndjjmdxeuoxvtzwicnhj3.streamlit.app/>
 - **SCL Inventory** — inventario full-stack: [frontend con Django](https://github.com/RomanOsma/scl_frontend_django) y [backend con FastAPI](https://github.com/RomanOsma/scl_backend_fastapi).
 - **Lakehouse en Microsoft Fabric** — capas Bronze, Silver y Gold: <https://github.com/RomanOsma/Fabric>
+- **Plantilla Base IA** — esqueleto reutilizable para programar con IA (harness, flujo SDD, skills y scripts): [repo](https://github.com/RomanOsma/plantilla-base-ia).
+- **Curso-MoureDev-IA** — curso «El nuevo programador» completado en local con Diario de Estudio y SDD: [repo](https://github.com/RomanOsma/Curso-MoureDev-IA).
+- **Domótica con Home Assistant** — la casa en un solo panel con acceso remoto: [repo](https://github.com/RomanOsma/domotica-home-assistant).
+- **ImagenVideo — pipeline imagen/vídeo** — estudio de producción con ComfyUI en local: [repo](https://github.com/RomanOsma/imagenvideo-pipeline).
+- **Sistema Solar con IA** — 4 variantes de un sistema solar 3D generadas con IA y un orquestador que las compara: [repo](https://github.com/RomanOsma/sistema-solar-ia).
 
 ## Formación
 
