@@ -766,6 +766,47 @@ main { overflow-x: hidden; }
   text-decoration: underline;
 }
 
+/* Tarjeta con descripción y etiquetas de tecnologías siempre visibles */
+.project-card--info { background: var(--bg-secondary); }
+
+.project-card--info .card-content {
+  position: static;
+  width: 100%;
+  padding: 18px 20px 20px;
+}
+
+.project-card--info :is(.card-title, .publish-date) {
+  opacity: 1;
+  transform: none;
+}
+
+.project-card--info .card-title { margin-bottom: 8px; }
+
+.project-card--info .card-desc {
+  font-size: var(--fs-6);
+  color: var(--color-light);
+  line-height: 1.5;
+  margin-bottom: 14px;
+}
+
+.project-card--info .card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  margin-bottom: 14px;
+}
+
+.project-card--info .card-tags li {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--color-primary);
+  background: hsla(0, 0%, 100%, 0.08);
+  border: 1px solid hsla(0, 0%, 100%, 0.18);
+  border-radius: 999px;
+  padding: 4px 11px;
+}
+
 .load-more {
   font-size: var(--fs-4);
   color: var(--raw-seinna);

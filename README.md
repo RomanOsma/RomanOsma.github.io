@@ -31,6 +31,8 @@ webs interactivas, aplicaciones con Python, un sistema de inventario full-stack
 - **Domótica con Home Assistant** — la casa en un solo panel con acceso remoto: [repo](https://github.com/RomanOsma/domotica-home-assistant).
 - **ImagenVideo — pipeline imagen/vídeo** — estudio de producción con ComfyUI en local: [repo](https://github.com/RomanOsma/imagenvideo-pipeline).
 - **Sistema Solar con IA** — 4 variantes de un sistema solar 3D generadas con IA y un orquestador que las compara: [repo](https://github.com/RomanOsma/sistema-solar-ia).
+- **Voz para agentes** — voz en español para respuestas finales de OpenCode (Python, Edge TTS, faster-whisper), con push-to-talk y web móvil: [repo](https://github.com/RomanOsma/Voz).
+- **UILoadBat** — interfaz Electron + Node.js para lanzar y configurar los `.bat` de Strata, con benchmark de configuraciones: [repo](https://github.com/RomanOsma/UILoadBat).
 
 ## Formación
 
